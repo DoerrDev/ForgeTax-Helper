@@ -8,6 +8,12 @@
 
 **Keywords:** ForgeTax trainer, ForgeTax cheat, ForgeTax gold hack, ForgeTax infinite gold, ForgeTax crystal ball, ForgeTax oracle, ForgeTax prediction, ForgeTax mod, ForgeTax 修改器, ForgeTax 金币修改, ForgeTax 锻造助手, ForgeTax 水晶球, Windows x64, Win32, GDI+, AOB scan, Unity IL2CPP.
 
+## Preview
+
+| English (default) | 中文 |
+| --- | --- |
+| ![ForgeTax Helper English UI](docs/screenshot-en.png) | ![ForgeTax Helper 中文界面](docs/screenshot-zh.png) |
+
 ## Features
 
 | Feature | Description |
