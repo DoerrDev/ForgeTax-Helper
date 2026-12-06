@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="96" alt="ForgeTax Helper icon"></p>
+
 # ForgeTax Helper — ForgeTax 锻造助手
 
 **English** · [中文](#中文说明)

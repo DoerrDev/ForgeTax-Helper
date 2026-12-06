@@ -676,6 +676,7 @@ int showWindow(HINSTANCE instance, int show) {
     wc.hInstance = instance;
     wc.lpszClassName = className;
     wc.hCursor = LoadCursorW(nullptr, MAKEINTRESOURCEW(32512));
+    wc.hIcon = LoadIconW(instance, MAKEINTRESOURCEW(1));
     RegisterClassW(&wc);
 
     const UINT dpi = GetDpiForSystem();

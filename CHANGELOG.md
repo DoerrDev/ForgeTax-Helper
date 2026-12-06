@@ -9,6 +9,7 @@ First public release. Supports Steam build `27180956`.
 - Orb charge: read and refill to 7.
 - Predict next strike, optional auto-predict, and 25/50/75/100 % ruin & damage reduction.
 - **English / 中文 UI switch** (top-right, English by default). CLI accepts `--lang zh|en`.
+- App icon (`icon.svg`, embedded in the EXE as `icon.ico`).
 - Self-contained x64 `Trainer.exe` with the prophecy helper embedded.
 
 ### UI improvements
@@ -24,6 +25,7 @@ First public release. Supports Steam build `27180956`.
 - 水晶球充能读取与补满。
 - 预言下一锤、自动预言、25/50/75/100% 降低毁坏与损伤。
 - **中英文界面切换**（右上角，默认英文）；命令行支持 `--lang zh|en`。
+- 应用图标（`icon.svg`，以 `icon.ico` 嵌入 EXE）。
 - 内含预言组件的独立 x64 `Trainer.exe`。
 
 ### 界面优化
